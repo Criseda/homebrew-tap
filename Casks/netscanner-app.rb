@@ -1,8 +1,8 @@
 # NetScanner for macOS, the native app. The token has an -app suffix
 # because the `netscanner` formula in this tap already takes the name.
 cask "netscanner-app" do
-  version "0.1.0"
-  sha256 "a52ef544da3cee04cebe378cacc1a454e9d5e91d225495fdb51dacd94b7ee24a"
+  version "0.2.0"
+  sha256 "b9b22750bf64728a7011ce0fa45f2423db74016bc9e13d4381ce6a07ee7a0688"
 
   url "https://github.com/Criseda/NetScanner-MacOS/releases/download/v#{version}/NetScanner-#{version}.zip"
   name "NetScanner"
