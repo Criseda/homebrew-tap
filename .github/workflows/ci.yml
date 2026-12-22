@@ -1,5 +1,6 @@
-# Lints and audits every formula and cask in the tap, and installs and
-# tests every formula, on each push to main and each pull request.
+# Lints and audits every formula and cask in the tap, installs and tests
+# every formula, and installs every cask, on each push to main and each
+# pull request.
 name: CI
 
 on:
@@ -44,4 +45,18 @@ jobs:
             formula="criseda/tap/$(basename "$file" .rb)"
             brew install "$formula"
             brew test "$formula"
+          done
+
+      # Catches a release zip that does not download, match its sha256
+      # or unpack to the app, or whose signature is broken.
+      - name: Install every cask
+        run: |
+          for file in Casks/*.rb; do
+            cask="criseda/tap/$(basename "$file" .rb)"
+            appdir="$(mktemp -d)"
+            brew install --cask --appdir="$appdir" "$cask"
+            for app in "$appdir"/*.app; do
+              codesign --verify --deep --strict "$app"
+            done
+            brew uninstall --cask "$cask"
           done

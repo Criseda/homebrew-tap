@@ -30,5 +30,6 @@ request per outdated package (`.github/scripts/bump.py`). Run it by
 hand from the Actions tab, or locally with
 `python3 .github/scripts/bump.py --dry-run` to list what is outdated.
 
-CI runs `brew style` and `brew audit` on the whole tap, and installs
-and tests every formula, on each push and pull request.
+CI runs `brew style` and `brew audit` on the whole tap, installs and
+tests every formula, and installs every cask, on each push and pull
+request.
