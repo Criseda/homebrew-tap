@@ -17,23 +17,23 @@ class Netscanner < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Criseda/NetScanner/releases/download/v1.8.0/macos-arm64.zip"
-      sha256 "c777c766801d16398730257c121c1ef8c11349b7280803d0a1eac2bc31ffbc20"
+      url "https://github.com/Criseda/NetScanner/releases/download/v2.0.0/macos-arm64.zip"
+      sha256 "1a76e809cae188ea994708a85087dba7be81309c5111531c4d1bb28f03dc7033"
     end
     on_intel do
-      url "https://github.com/Criseda/NetScanner/releases/download/v1.8.0/macos-x86_64.zip"
-      sha256 "21fd5a8878ea2389304e8abe269c25ccbbe7606006327b145cc7ccd4dc59b492"
+      url "https://github.com/Criseda/NetScanner/releases/download/v2.0.0/macos-x86_64.zip"
+      sha256 "22e43cb26ed7ee518d5a43427d296f70ef41bcbea2931485f9c4fc69c6a860a6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Criseda/NetScanner/releases/download/v1.8.0/linux-arm64.zip"
-      sha256 "9ac2e2af856c7463b369010c8165f7d969d87cc0b4913652fe8b0147ca5df888"
+      url "https://github.com/Criseda/NetScanner/releases/download/v2.0.0/linux-arm64.zip"
+      sha256 "90a363b672026206bb714a3f09ef4855cd02fc6da25385b6ac40d0996bed1b9f"
     end
     on_intel do
-      url "https://github.com/Criseda/NetScanner/releases/download/v1.8.0/linux-x86_64.zip"
-      sha256 "4e943b8ae6a96bd4e8238967d4d66bd541dd6fdade8eea09ef257ae316a2bb83"
+      url "https://github.com/Criseda/NetScanner/releases/download/v2.0.0/linux-x86_64.zip"
+      sha256 "2fe6769a6e83dc9837c77a2b9d9eeee28adcb94632fb51665f2e054a290ea1dc"
     end
   end
 
