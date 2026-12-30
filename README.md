@@ -18,7 +18,7 @@ brew install --cask criseda/tap/<cask>
 
 | Cask | What it is |
 | --- | --- |
-| `netscanner-app` | [NetScanner for macOS](https://github.com/Criseda/NetScanner-MacOS), the native app for NetScanner (macOS 26 or later). Not notarized yet: its caveats say how to allow the first launch. |
+| `netscanner-app` | [NetScanner for macOS](https://github.com/Criseda/NetScanner/tree/main/apps/macos), the native app for NetScanner (macOS 26 or later). Not notarized yet: its caveats say how to allow the first launch. |
 | `taskman` | [TaskMan](https://github.com/Criseda/taskman-macos), a system monitor that works like Windows Task Manager (Apple Silicon, macOS 26 or later). Not notarized yet: its caveats say how to allow the first launch. |
 
 ## Maintaining
