@@ -1,17 +1,20 @@
 # NetScanner for macOS, the native app. The token has an -app suffix
 # because the `netscanner` formula in this tap already takes the name.
 cask "netscanner-app" do
-  version "0.2.0"
-  sha256 "b9b22750bf64728a7011ce0fa45f2423db74016bc9e13d4381ce6a07ee7a0688"
+  version "2.0.0"
+  sha256 "c5c844fb7564dfc5297181882951b6ea0f02cc9e5a6cea7bde6345ca40be2eb1"
 
-  url "https://github.com/Criseda/NetScanner-MacOS/releases/download/v#{version}/NetScanner-#{version}.zip"
+  url "https://github.com/Criseda/NetScanner/releases/download/macos-v#{version}/NetScanner-#{version}.zip"
   name "NetScanner"
   desc "Native app for the NetScanner LAN scanner"
-  homepage "https://github.com/Criseda/NetScanner-MacOS"
+  homepage "https://github.com/Criseda/NetScanner"
 
+  # The engine and the Windows app release from the same repository, so
+  # "latest" is not this app.
   livecheck do
     url :url
-    strategy :github_latest
+    regex(/^macos-v(\d+(?:\.\d+)+)$/i)
+    strategy :github_releases
   end
 
   depends_on macos: :tahoe
