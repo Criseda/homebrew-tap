@@ -7,9 +7,12 @@ class Netscanner < Formula
   homepage "https://github.com/Criseda/NetScanner"
   license "GPL-3.0-only"
 
+  # The macOS and Windows apps release from the same repository, as
+  # macos-v... and windows-v..., so "latest" is not always this one.
   livecheck do
     url :homepage
-    strategy :github_latest
+    regex(/^v(\d+(?:\.\d+)+)$/i)
+    strategy :github_releases
   end
 
   on_macos do
